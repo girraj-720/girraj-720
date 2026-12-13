@@ -36,6 +36,7 @@
   <a href="#-3-cloud-migration--enterprise-architecture-blueprint"><img src="https://img.shields.io/badge/Cloud_Migration-0A1120?style=flat-square&logo=icloud&logoColor=00D2FF" alt="Cloud Migration" /></a>
   <a href="#-4-azure-finops-governance--observability"><img src="https://img.shields.io/badge/FinOps_%26_Monitor-0A1120?style=flat-square&logo=prometheus&logoColor=10B981" alt="FinOps" /></a>
   <br /><br />
+  <a href="mailto:gs9131015@gmail.com"><img src="https://img.shields.io/badge/Email-gs9131015%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/girraj-singh-804291348"><img src="https://img.shields.io/badge/LinkedIn-Girraj%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/girraj-720"><img src="https://img.shields.io/badge/GitHub-@girraj--720-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=girraj-720&label=Profile%20Views&color=00D2FF&style=for-the-badge" alt="Profile Views" />
